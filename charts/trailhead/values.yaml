@@ -324,12 +324,12 @@ database:
   enabled: true
   type: postgresql
   version:
-    postgresql: "18"
+    postgresql: "19"
   cluster:
     # Named outright, with its digest, so a rebuild under the same tag
     # arrives by a PR and never at a pod restart. `standard` is the smaller
     # flavour. It moves by hand, like the subchart's version in Chart.yaml.
-    imageName: ghcr.io/cloudnative-pg/postgresql:18-standard-trixie@sha256:23719505c7cc417b043ffd9998b44ab8d57fec1d92f0bf11b231a1754a5962f2
+    imageName: ghcr.io/cloudnative-pg/postgresql:19-standard-trixie@sha256:1bc76135bc5d85412cac6b921aa18999a65fc95ffb5e7232b4c60046c94f52ff
     # Three instances, so a drain or a failed instance hands over to a
     # standby in seconds.
     instances: 3
