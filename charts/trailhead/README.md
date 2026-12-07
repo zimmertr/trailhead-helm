@@ -178,7 +178,7 @@ The database's owner is `app`, whose Secret (`<release>-database-app`) the opera
 | `authorizationPolicy.adminDenyHeaders` | `[cf-connecting-ip]` | Headers that get a request refused by admin. Empty turns it off |
 | `database.enabled` | `true` | Run the database. Off, no service gets a `DATABASE_URL` |
 | `database.cluster.roles` | one login per service | CloudNativePG managed roles. Each `passwordSecret` is a `kubernetes.io/basic-auth` Secret created by hand |
-| `database.*` | PostgreSQL `18` pinned by digest, three instances, `5Gi` each, a PDB, no superuser | Everything else under `database` is the CloudNativePG [`cluster` chart's values](https://github.com/cloudnative-pg/charts/tree/main/charts/cluster), passed through |
+| `database.*` | PostgreSQL `19` pinned by digest, three instances, `5Gi` each, a PDB, no superuser | Everything else under `database` is the CloudNativePG [`cluster` chart's values](https://github.com/cloudnative-pg/charts/tree/main/charts/cluster), passed through |
 
 ## Environment variables
 
