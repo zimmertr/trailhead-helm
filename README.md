@@ -1,5 +1,7 @@
 # trailhead-helm
 
+<img src="docs/images/icon.svg" alt="" width="96">
+
 Helm chart for [trailhead](https://github.com/zimmertr/trailhead), published as an OCI artifact to GHCR.
 
 - **Chart:** [`charts/trailhead`](./charts/trailhead). See its [README](./charts/trailhead/README.md) for values and usage.

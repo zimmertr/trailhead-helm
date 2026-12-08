@@ -20,6 +20,7 @@ dependencies:
     repository: https://cloudnative-pg.github.io/charts
     condition: database.enabled
 home: https://github.com/zimmertr/trailhead
+icon: https://raw.githubusercontent.com/zimmertr/trailhead-helm/main/docs/images/icon.svg
 sources:
   - https://github.com/zimmertr/trailhead
   - https://github.com/zimmertr/trailhead-helm
