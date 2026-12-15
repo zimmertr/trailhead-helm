@@ -21,7 +21,7 @@ jobs:
   # `Chart / Chart`. Decision records 0001 and 0005.
   chart:
     name: Chart
-    uses: zimmertr/yggdrasil/.github/workflows/chart.yml@e7396a859896f0b522589a11689d272ed055ae0e # v3.2.5
+    uses: zimmertr/yggdrasil/.github/workflows/chart.yml@510f8cb777c74e506a078ed2337fff9c40e67c5b # v3.2.6
     permissions:
       contents: read
     with:
